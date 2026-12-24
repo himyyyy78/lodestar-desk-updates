@@ -1,1 +1,1 @@
-{"version": "2.12.0", "file": "desk-2.12.0.zip", "sha256": "efd3ae48e9fc3a017482083a72b49a23d111ff4cdf977d24e008d98e2a46fd56", "notes": "One simple signal feed: the best trade to take, with entry, stop loss and take profit from 1:1 to 1:5. Adds order flow signals. Percentages are behind a click."}
+{"version": "2.13.0", "file": "desk-2.13.0.zip", "sha256": "c6841a6258b681d86146218ab0a39d1ad477f224cf76fb400824cc69fa008a89", "notes": "Only the strongest signals are shown, with the most to risk on each account. Adds Swing Trend and Coin Breakout with fixed take profits."}
