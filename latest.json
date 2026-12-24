@@ -1,1 +1,1 @@
-{"version": "2.11.2", "file": "desk-2.11.2.zip", "sha256": "eda9b00c03e1bd06d37eb1eaaf462cdb30bc3023d7c30bffa9ed83eabcfaa2ea", "notes": "Adds a filtered liquidity sweep on Bitcoin, Ethereum and Solana to the ICT signals, with take profits at 1:2 and 1:3."}
+{"version": "2.12.0", "file": "desk-2.12.0.zip", "sha256": "efd3ae48e9fc3a017482083a72b49a23d111ff4cdf977d24e008d98e2a46fd56", "notes": "One simple signal feed: the best trade to take, with entry, stop loss and take profit from 1:1 to 1:5. Adds order flow signals. Percentages are behind a click."}
